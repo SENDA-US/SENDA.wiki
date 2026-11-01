@@ -6,12 +6,8 @@ The goal of this internal research platform is to provide a stable, scalable, an
 
 ## 📚 User Manuals
 You can download the complete step-by-step guides for platform usage here:
-* [Administrator and Researcher Manual (English)](https://github.com/userattachments/files/34238905/ManualUsuarios_en.pdf)
-* [Manual de Administrador e Investigador (Español)](https://github.com/userattachments/files/34238907/ManualUsuarios_es.pdf)
+* Administrator and Researcher Manual (English) →
+[ManualUsuarios_en.pdf](https://github.com/user-attachments/files/34239081/ManualUsuarios_en.pdf)
 
-## ⚙️ Technical Documentation
-Explore the sidebar or click the links below to understand the platform's inner workings:
-
-* **[Architecture & Tech Stack]()**: Overview of the layered architecture, Django, React, PostgreSQL, Celery, and Docker implementation.
-* **[Data Model & OAuth 2.0 Strategy]()**: Explanation of the Google Account per participant approach and the relational database schema.
-* **[Development Sprints]()**: Project evolution, ETL automation, and the incremental delta-sync implementation.
+* Manual de Administrador e Investigador (Español) → 
+[ManualUsuarios_es.pdf](https://github.com/user-attachments/files/34239059/ManualUsuarios_es.pdf)
