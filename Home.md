@@ -1,13 +1,13 @@
-# Welcome to the SENDA Wiki
+# Bienvenido a la Wiki de SENDA
 
-**SENDA** (Emotional Health and Neuroscience for the Development of Andalusia) is a research project developed by the Department of Experimental Psychology and Social Psychology at the University of Seville. 
+Esta es la documentación técnica de la plataforma **SENDA** (Salud Emocional y Neurociencia para el Desarrollo de Andalucía). 
 
-The goal of this internal research platform is to provide a stable, scalable, and reproducible infrastructure to automate the acquisition and storage of physiological data collected via **Fitbit Charge 6** devices using the **Google Health API**.
+Para una guía de inicio rápido (Quick Start), requisitos previos y despliegue básico, consulta el **[README principal del proyecto](https://github.com/SENDA-US/SENDA)**.
 
-## 📚 User Manuals
-You can download the complete step-by-step guides for platform usage here:
-* Administrator and Researcher Manual (English) →
-[ManualUsuarios_en.pdf](https://github.com/user-attachments/files/34239081/ManualUsuarios_en.pdf)
-
-* Manual de Administrador e Investigador (Español) → 
-[ManualUsuarios_es.pdf](https://github.com/user-attachments/files/34239059/ManualUsuarios_es.pdf)
+## ¿Qué encontrarás aquí?
+Esta Wiki está diseñada para el equipo de desarrollo e investigadores del proyecto. Utiliza la barra lateral para navegar por:
+*   **Guía de Desarrollo:** Detalles sobre el entorno Docker, Git y variables.
+*   **Arquitectura y Modelo de Datos:** Cómo funciona el sistema por dentro.
+*   **Evolución del Proyecto:** Historial de los Sprints (Scrum).
+*   **Solución de Problemas (Troubleshooting):** Errores comunes y cómo solucionarlos.
+*   **Manuales de Usuario:** Documentación de uso para investigadores y administradores.
